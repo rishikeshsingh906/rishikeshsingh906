@@ -6,7 +6,7 @@
 
 - 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/rishikesh-kumar-singh-44b408245/](https://www.linkedin.com/in/rishikesh-kumar-singh-44b408245/)
 
-- 💬 Ask me about **HTML,CSS,Javascript,C++,C,Python,React.**
+- 💬 Ask me about **JAVA,OOPs,Java Collections Framework,JDBC,My-Sql,Python,JavaScript,HTML,CSS,,C++,C,React.**
 
 - 📫 How to reach me **rishikeshsingh906@gmail.com**
 
