@@ -1,50 +1,40 @@
-
-<!-- ===================== HERO SECTION ===================== -->
+<!-- ===================== ANIMATED HEADER ===================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:090979,50:00C9FF,100:7B2FF7&text=Rishikesh%20Kumar%20Singh&fontSize=48&fontColor=ffffff&fontAlignY=45&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%7C%20Problem%20Solver&descSize=17&descAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1D4ED8,70:2563EB,100:7C3AED&height=220&section=header&text=Rishikesh%20Kumar%20Singh&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%7C%20Problem%20Solver&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Reliable+Backend+Systems;Java+%7C+Spring+Boot+%7C+Spring+Security;Designing+RESTful+APIs;Learning+DSA+%26+System+Design;Turning+Ideas+Into+Working+Software" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=750&lines=Java+Backend+Developer;Building+RESTful+APIs+with+Spring+Boot;Exploring+Spring+Security+%26+System+Design;Turning+Ideas+Into+Working+Applications;Always+Learning.+Always+Building." />
 
 <br/>
 
-<a href="https://github.com/rishikeshsingh906">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/rishikesh-kumar-singh-44b408245/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:rishikeshsingh906@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/9gClYIKZAO/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/rishikeshsingh906)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rishikesh-kumar-singh-44b408245/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/9gClYIKZAO/)
 
-<br/><br/>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=rishikeshsingh906&style=flat-square&color=00C9FF&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=rishikeshsingh906&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-<!-- ===================== ABOUT ME ===================== -->
+<!-- ===================== ABOUT ===================== -->
 
-## 👨‍💻 About Me
+## About Me
 
-<img align="right" width="300" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
+<img align="right" width="250" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
 
-Hello! I'm **Rishikesh Kumar Singh**, a Computer Science graduate passionate about building backend applications and solving real-world problems through code.
+I'm **Rishikesh Kumar Singh**, a Computer Science and Engineering graduate passionate about backend engineering and software development.
 
-- 🎓 B.Tech in Computer Science & Engineering (2025)
-- 💻 Focused on Java Backend Development
-- ⚙️ Building applications with Spring Boot
-- 🔐 Exploring Spring Security and Authentication
-- 🗄️ Working with relational databases
-- 🧠 Practicing Data Structures & Algorithms
-- 🚀 Interested in scalable and maintainable software
+- B.Tech in Computer Science & Engineering (2025)
+- Focused on Java Backend Development
+- Building applications with Spring Boot
+- Working with REST APIs and relational databases
+- Exploring Spring Security and authentication
+- Practicing Data Structures and Algorithms
+- Interested in clean code and scalable applications
 
 <br clear="right"/>
 
@@ -52,29 +42,29 @@ Hello! I'm **Rishikesh Kumar Singh**, a Computer Science graduate passionate abo
 
 <!-- ===================== TECH STACK ===================== -->
 
-## ⚡ Technical Skills
+## Technical Skills
 
 <div align="center">
 
-### Programming Languages
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=java,cpp,c,python,javascript&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=java,js,cpp,python,c&theme=dark" />
 
-### Backend Development
+**Backend Development**
 
-<img src="https://skillicons.dev/icons?i=spring,hibernate,nodejs,express&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=spring,hibernate,nodejs,express&theme=dark" />
 
-### Databases
+**Databases**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,firebase&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=mysql,postgresql,firebase&theme=dark" />
 
-### Frontend Development
+**Frontend Development**
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,html,css,vite&theme=dark" />
 
-### Tools & Platforms
+**Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,docker,maven,linux,figma&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,maven,docker,linux&theme=dark" />
 
 </div>
 
@@ -82,15 +72,15 @@ Hello! I'm **Rishikesh Kumar Singh**, a Computer Science graduate passionate abo
 
 <!-- ===================== CURRENT FOCUS ===================== -->
 
-## 🎯 What I'm Currently Working On
+## What I'm Working On
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚙️ Backend Engineering
+### Backend Engineering
 
-- Java & OOP
+- Java & Object-Oriented Programming
 - Spring Boot
 - Spring Data JPA
 - Hibernate
@@ -99,17 +89,16 @@ Hello! I'm **Rishikesh Kumar Singh**, a Computer Science graduate passionate abo
 - JWT & Session Authentication
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚀 Developer Growth
+### Engineering Growth
 
 - Data Structures & Algorithms
-- Problem Solving
 - SQL & Database Design
 - System Design Fundamentals
-- Docker
-- Application Deployment
-- Clean Code & Best Practices
+- Docker & Deployment
+- Clean Code
+- Software Architecture
 
 </td>
 </tr>
@@ -119,183 +108,106 @@ Hello! I'm **Rishikesh Kumar Singh**, a Computer Science graduate passionate abo
 
 <!-- ===================== PROJECTS ===================== -->
 
-## 🚀 Featured Projects
+## Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+### 01 — Platterly | Food Ordering Application
 
-<h3 align="center">🔐 Session Authentication System</h3>
+A full-stack food ordering platform with restaurant browsing, menu management, user authentication, and cart functionality.
 
-<p align="center">
-A full-stack authentication application featuring secure server-side sessions and protected routes.
-</p>
+**Technologies:** Java · Spring Boot · React · MySQL · REST APIs
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,postgresql,react"/>
-</p>
+[![Explore Project](https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishikeshsingh906/Platterly-full-stack-food-ordering-application)
 
-<p align="center">
-<b>Java • Spring Boot • Spring Security • PostgreSQL • React</b>
-</p>
+### 02 — Money Transfer System
 
-</td>
-<td width="50%">
+A backend application supporting account management, deposits, money transfers, balance enquiries, and transaction history.
 
-<h3 align="center">🍔 Swiggy Clone</h3>
+**Technologies:** Java · Spring Boot · Spring Data JPA · MySQL
 
-<p align="center">
-A food ordering application with restaurant listings, authentication and backend API integration.
-</p>
+[![Explore Project](https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishikeshsingh906/money-transfer-system)
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,mysql,react"/>
-</p>
+### 03 — Session Authentication System
 
-<p align="center">
-<b>Java • Spring Boot • MySQL • React</b>
-</p>
+A full-stack authentication application implementing server-side sessions, protected endpoints, login, signup, and logout.
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+**Technologies:** Java · Spring Boot · Spring Security · PostgreSQL · React
 
-<h3 align="center">🎓 Student Management System</h3>
+[![Explore Project](https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishikeshsingh906/spring-boot-session-authentication)
 
-<p align="center">
-A RESTful CRUD application with DTOs, validation and centralized exception handling.
-</p>
+### 04 — Student Management System
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,mysql"/>
-</p>
+A RESTful CRUD application featuring DTOs, input validation, and centralized exception handling.
 
-<p align="center">
-<b>Java • Spring Boot • JPA • Hibernate • MySQL</b>
-</p>
+**Technologies:** Java · Spring Boot · JPA · Hibernate · MySQL
 
-</td>
-<td width="50%">
+[![Explore Project](https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishikeshsingh906/student-management-system-with-dto_exception-handler-)
 
-<h3 align="center">🛡️ Anti-AI Browser Protection</h3>
+### 05 — FoodFlow
 
-<p align="center">
-A browser protection dashboard with AI website blocking and threat visualization.
-</p>
+A food ordering workflow project integrating backend services with process orchestration.
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nodejs,express"/>
-</p>
+**Technologies:** Java · Spring Boot · React · MySQL · Camunda · ActiveMQ
 
-<p align="center">
-<b>React • Node.js • Express.js • REST APIs</b>
-</p>
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-<h3 align="center">👩‍💼 bSafe – Women Safety App</h3>
-
-<p align="center">
-A mobile safety application with SOS functionality, live location and geofencing.
-</p>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase"/>
-</p>
-
-<p align="center">
-<b>Flutter • Dart • Firebase</b>
-</p>
-
-</td>
-<td width="50%">
-
-<h3 align="center">🍽️ FoodFlow</h3>
-
-<p align="center">
-A food ordering workflow project integrating backend services and process orchestration.
-</p>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,react,mysql"/>
-</p>
-
-<p align="center">
-<b>Java • Spring Boot • React • MySQL • Camunda</b>
-</p>
-
-</td>
-</tr>
-</table>
+[![Explore Project](https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishikeshsingh906/foodflow)
 
 ---
 
-<!-- ===================== GITHUB ANALYTICS ===================== -->
+<!-- ===================== GITHUB STATS ===================== -->
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rishikeshsingh906&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=rishikeshsingh906&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishikeshsingh906&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishikeshsingh906&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=rishikeshsingh906&theme=tokyonight&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=rishikeshsingh906&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🏆 GitHub Achievements
+<!-- ===================== CONTRIBUTIONS ===================== -->
 
-<div align="center">
+## Contribution Activity
 
-<img src="https://github-profile-trophy.vercel.app/?username=rishikeshsingh906&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6"/>
-
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rishikeshsingh906&bg_color=1a1b27&color=70a5fd&line=3b82f6&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Graph" width="100%" />
+</p>
 
 ---
 
-## 📈 Contribution Graph
+<!-- ===================== TROPHIES ===================== -->
 
-<div align="center">
+---
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rishikeshsingh906&bg_color=1a1b27&color=70a5fd&line=00d9ff&point=ffffff&area=true&hide_border=true" width="100%"/>
+## GitHub Achievements
 
-</div>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=rishikeshsingh906&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%" />
+</p>
 
 ---
 
 <!-- ===================== CONNECT ===================== -->
 
-## 🤝 Let's Connect
+## Let's Connect
 
 <div align="center">
 
-I'm always interested in connecting with developers, learning new technologies and exploring backend engineering opportunities.
+I'm always interested in learning, collaborating, building meaningful projects, and exploring software engineering opportunities.
 
-<a href="https://github.com/rishikeshsingh906">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/rishikesh-kumar-singh-44b408245/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:rishikeshsingh906@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/rishikeshsingh906)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rishikesh-kumar-singh-44b408245/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:rishikeshsingh906@gmail.com)
 
 <br/><br/>
 
-### 💬 "Great software is built one line of code at a time."
+**"Consistency builds skill. Curiosity builds great engineers."**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00C9FF,100:7B2FF7&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1D4ED8,70:2563EB,100:7C3AED&height=120&section=footer" width="100%" />
 
 </div>
